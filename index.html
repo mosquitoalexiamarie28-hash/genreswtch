@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Genre Switch</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎶 Genre Switch</h1>
+        <input type="text" placeholder="Enter a genre: Pop, Rock, Classical" id="txt_genre">
+        <br>
+        <button onclick="identify()">OK</button>
+        <h2 id="text"></h2>
+    </div>
+    <script>
+        function identify() {
+            let genre = document.getElementById("txt_genre").value.toLowerCase();
+            switch (genre) {
+                case "pop":
+                    alert("You chose POP");
+                    document.getElementById("text").innerHTML = "🎤 TRENDING POP SONGS:<br>1. Espresso - Sabrina Carpenter<br>2. Please Please Please - Sabrina Carpenter<br>3. Cruel Summer - Taylor Swift";
+                    break;
+                case "rock":
+                    alert("You chose ROCK");
+                    document.getElementById("text").innerHTML = "🎸 TRENDING ROCK SONGS:<br>1. Lost - Bring Me The Horizon<br>2. Dark Matter - Pearl Jam<br>3. The Foundations of Decay - My Chemical Romance";
+                    break;
+                case "classical":
+                    alert("You chose CLASSICAL");
+                    document.getElementById("text").innerHTML = "🎻 TRENDING CLASSICAL PIECES:<br>1. Beethoven Symphony No.7 (remastered)<br>2. Ludovico Einaudi - Experience<br>3. Max Richter - On The Nature of Daylight";
+                    break;
+                default:
+                    alert("Invalid genre");
+                    document.getElementById("text").innerText = "❌ Invalid genre";
+                    break;
+            }
+        }
+    </script>
+</body>
+</html>
